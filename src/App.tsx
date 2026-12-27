@@ -152,7 +152,7 @@ export default function App() {
   {asking && <StopDialog line={asking} onCancel={() => setAsking(null)} onOk={c => { stopLine(p, asking, c, 999); setAsking(null); }}/>}
 
   <footer className="taskbar">
-   <button className="start"><Icon name="logo"/>Inicio</button>
+   <a className="start" href="https://bruno-portfolio-azure.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Portafolio de Bruno Salas"><Icon name="logo"/>Portafolio</a>
    <button className={`task ${open ? 'active' : ''}`} onClick={() => setOpen(o => !o)}><Icon name="factory"/>Monitor de planta</button>
    <span className="tray"><Icon name="speaker"/>{clock(p.t)}</span>
   </footer>
